@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Amoura 🤍</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Georgia', serif;
+    background: #d98c9f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* GENERAL */
+.page {
+    display: none;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.active {
+    display: flex;
+}
+
+/* WHITE CARD */
+.card {
+    background: white;
+    width: 70%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    position: relative;
+    text-align: center;
+    z-index: 2;
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 28px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#continueBtn {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: #c94c4c;
+    color: white;
+}
+
+#yesBtn {
+    background: #c94c4c;
+    color: white;
+    font-size: 18px;
+}
+
+#noBtn {
+    background: #aaa;
+    position: absolute;
+}
+
+/* PHOTOS BACKGROUND */
+.photos {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 20px;
+    opacity: 0.25;
+    animation: move 40s linear infinite;
+}
+
+.photos img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@keyframes move {
+    from { transform: translateY(0); }
+    to { transform: translateY(-200px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎧 BACKGROUND MUSIC (plays on YES) -->
+<audio id="bgMusic" loop>
+    <source src="music/SweaterWeather.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+    <div class="card">
+        <div style="font-size:40px;">🕊️</div>
+
+        <h2>First, for the sake of your grandmother</h2>
+        <p><em>Allah yarhamha 🤍</em></p>
+
+        <p>
+            I know this period hasn’t been easy,<br>
+            but I wanted to do something just for you,<br>
+            something small that might make you smile,<br>
+            even for a little bit.
+        </p>
+
+        <button id="continueBtn" onclick="nextPage(2)">Continue</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <div class="card">
+        <h1>Would you be my Valentine? 🌹</h1>
+
+        <button id="yesBtn" onclick="playMusicAndGo()">Yes 💖</button>
+        <button id="noBtn" onmouseover="moveNo()">No</button>
+    </div>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+    <div class="photos">
+        <!-- PHOTOS -->
+        <img src="photos/pic1.jpg">
+        <img src="photos/pic2.jpg">
+        <img src="photos/pic3.jpg">
+        <img src="photos/pic4.jpg">
+        <img src="photos/pic5.jpg">
+        <img src="photos/pic6.jpg">
+
+        <img src="photos/pic7.jpeg">
+        <img src="photos/pic8.jpeg">
+        <img src="photos/pic9.jpeg">
+        <img src="photos/pic10.jpeg">
+        <img src="photos/pic11.jpeg">
+        <img src="photos/pic12.jpeg">
+        <img src="photos/pic13.jpeg">
+        <img src="photos/pic14.jpeg">
+        <img src="photos/pic15.jpeg">
+        <img src="photos/pic16.jpeg">
+        <img src="photos/pic17.jpeg">
+        <img src="photos/pic18.jpeg">
+        <img src="photos/pic19.jpeg">
+        <img src="photos/pic20.jpeg">
+        <img src="photos/pic21.jpeg">
+        <img src="photos/pic22.jpeg">
+        <img src="photos/pic23.jpeg">
+        <img src="photos/pic24.jpeg">
+        <img src="photos/pic25.jpeg">
+        <img src="photos/pic26.jpeg">
+        <img src="photos/pic27.jpeg">
+        <img src="photos/pic28.jpeg">
+        <img src="photos/pic29.jpeg">
+        <img src="photos/pic30.jpeg">
+        <img src="photos/pic31.jpeg">
+        <img src="photos/pic32.jpeg">
+        <img src="photos/pic33.jpeg">
+        <img src="photos/pic34.jpeg">
+        <img src="photos/pic35.jpeg">
+        <img src="photos/pic36.jpeg">
+        <img src="photos/pic37.jpeg">
+        <img src="photos/pic38.jpeg">
+        <img src="photos/pic39.jpeg">
+        <img src="photos/pic40.jpeg">
+        <img src="photos/pic41.jpeg">
+        <img src="photos/pic42.jpeg">
+        <img src="photos/pic43.jpeg">
+        <img src="photos/pic44.jpeg">
+        <img src="photos/pic45.jpeg">
+        <img src="photos/pic46.jpeg">
+        <img src="photos/pic47.jpeg">
+        <img src="photos/pic48.jpeg">
+        <img src="photos/pic49.jpeg">
+        <img src="photos/pic50.jpeg">
+        <img src="photos/pic51.jpeg">
+        <img src="photos/pic52.jpeg">
+        <img src="photos/pic53.jpeg">
+        <img src="photos/pic54.jpeg">
+        <img src="photos/pic55.jpeg">
+        <img src="photos/pic56.jpeg">
+        <img src="photos/pic57.jpeg">
+        <img src="photos/pic58.jpeg">
+        <img src="photos/pic59.jpeg">
+        <img src="photos/pic60.jpeg">
+    </div>
+
+    <div class="card">
+        <h1>Bech naamlou barchaa jaw 🤍</h1>
+        <h2>I love you, my dear Amoura ❤️</h2>
+    </div>
+</div>
+
+<script>
+function nextPage(n) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + n).classList.add('active');
+}
+
+function playMusicAndGo() {
+    const music = document.getElementById("bgMusic");
+    music.play();
+    nextPage(3);
+}
+
+function moveNo() {
+    const btn = document.getElementById('noBtn');
+    btn.style.left = Math.random() * 60 + "%";
+    btn.style.top = Math.random() * 60 + "%";
+
+    const yes = document.getElementById('yesBtn');
+    yes.style.fontSize =
+        (parseInt(getComputedStyle(yes).fontSize) + 3) + "px";
+}
+</script>
+
+</body>
+</html>
